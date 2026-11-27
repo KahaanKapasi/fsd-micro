@@ -40,7 +40,7 @@ export default function Sidebar() {
   );
 
   return (
-    <aside className="flex w-64 shrink-0 flex-col bg-slate-900 text-white">
+    <aside className={`${activeId ? 'hidden md:flex' : 'flex'} w-full shrink-0 flex-col bg-slate-900 text-white md:w-64`}>
       <button onClick={() => setProfile(true)} className="flex items-center gap-3 border-b border-white/10 p-4 text-left hover:bg-white/5">
         <Avatar user={me} size={10} showStatus />
         <div className="min-w-0">

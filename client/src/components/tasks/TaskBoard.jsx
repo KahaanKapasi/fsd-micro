@@ -78,7 +78,7 @@ export default function TaskBoard({ conversation, onClose }) {
   };
 
   return (
-    <aside className="flex min-h-0 w-[26rem] max-w-[45vw] shrink-0 flex-col border-l border-slate-200 bg-slate-50" aria-label="Task board">
+    <aside className="fixed inset-0 z-30 flex min-h-0 w-full flex-col border-l md:static md:z-auto md:w-[26rem] md:max-w-[45vw] md:shrink-0 border-slate-200 bg-slate-50" aria-label="Task board">
       <header className="flex items-center gap-2 border-b border-slate-200 bg-white p-3">
         <h2 className="flex-1 font-semibold">Tasks <span className="text-sm font-normal text-slate-400">({visible.length})</span></h2>
         <div className="flex rounded-lg border border-slate-200 p-0.5">

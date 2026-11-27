@@ -3,6 +3,9 @@
   command = "npm run build"
   publish = "dist"
 
+[build.environment]
+  VITE_BACKEND_URL = "https://perceivable-angelo-gyratory.ngrok-free.dev"
+
 # SPA fallback. Set VITE_BACKEND_URL (Netlify env var) to the hosted backend's URL,
 # and CLIENT_ORIGIN on the backend to this site's URL.
 [[redirects]]

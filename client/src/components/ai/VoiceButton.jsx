@@ -16,7 +16,7 @@ export default function VoiceButton({ onTranscript }) {
             <span key={i} className="w-[3px] rounded bg-red-500 transition-[height]" style={{ height: `${Math.max(12, l * 100)}%` }} />
           ))}
         </div>
-        {v.interim && <span className="max-w-[10rem] truncate text-xs text-slate-600">{v.interim}</span>}
+        {v.interim && <span className="hidden max-w-[10rem] truncate sm:inline text-xs text-slate-600">{v.interim}</span>}
         <button type="button" onClick={v.cancel} aria-label="Cancel recording" className="rounded-full p-1 text-slate-500 hover:bg-red-100"><X size={16} /></button>
         <button type="button" onClick={async () => onTranscript(await v.stop())} aria-label="Insert transcribed text" className="rounded-full bg-emerald-500 p-1 text-white hover:bg-emerald-600"><Check size={16} /></button>
       </div>

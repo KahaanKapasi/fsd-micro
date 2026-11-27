@@ -35,7 +35,7 @@ function MessageItem({ message, sender, mine, showHeader, seenCount, memberCount
   return (
     <div className={`group flex gap-3 px-4 ${showHeader ? 'mt-3' : 'mt-0.5'} ${mine ? 'flex-row-reverse' : ''}`}>
       <div className="w-8 shrink-0">{showHeader && <Avatar user={sender} size={8} />}</div>
-      <div className={`flex min-w-0 max-w-[75%] flex-col ${mine ? 'items-end' : 'items-start'}`}>
+      <div className={`flex min-w-0 max-w-[85%] flex-col sm:max-w-[75%] ${mine ? 'items-end' : 'items-start'}`}>
         {showHeader && (
           <div className="mb-0.5 text-xs text-slate-500">
             <span className="font-semibold text-slate-700">{mine ? 'You' : sender?.name || 'Unknown'}</span> · {timeLabel(message.createdAt)}
@@ -59,7 +59,7 @@ function MessageItem({ message, sender, mine, showHeader, seenCount, memberCount
             </div>
           )}
           {!isTask && (
-            <div className="flex items-center gap-0.5 rounded-lg bg-slate-100 p-0.5 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100">
+            <div className="flex items-center gap-0.5 rounded-lg bg-slate-100 p-0.5 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100 [@media(hover:none)]:opacity-100">
               {message.content && <TranslateMenu message={message} onTranslated={(t) => (t.error ? alert(t.error) : setTranslation(t))} />}
               {message.content && (
                 <button onClick={() => onConvertToTask(message)} aria-label="Convert to task" title="Convert to task" className="rounded p-1 text-slate-500 hover:bg-slate-200"><ListTodo size={15} /></button>

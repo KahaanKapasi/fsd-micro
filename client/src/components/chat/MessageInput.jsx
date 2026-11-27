@@ -125,7 +125,7 @@ export default function MessageInput({ conversation }) {
           onPaste={(e) => e.clipboardData.files.length && addFiles([...e.clipboardData.files])}
           placeholder="Message… (try /task Title @user due:2030-01-31)"
           aria-label="Message"
-          className="max-h-32 min-h-[40px] flex-1 resize-none rounded-2xl border border-slate-300 bg-white px-4 py-2 text-sm text-slate-900 outline-none focus:border-indigo-500"
+          className="max-h-32 min-h-[40px] min-w-0 flex-1 resize-none rounded-2xl border border-slate-300 bg-white px-4 py-2 text-sm text-slate-900 outline-none focus:border-indigo-500"
         />
         <VoiceButton onTranscript={insert} />
         <button onClick={send} disabled={busy || (!text.trim() && !files.length)} aria-label="Send" className="rounded-full bg-indigo-600 p-2.5 text-white hover:bg-indigo-700 disabled:opacity-40"><Send size={18} /></button>

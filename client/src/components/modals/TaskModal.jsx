@@ -47,7 +47,7 @@ export default function TaskModal({ conversation, task, initial = {}, onClose })
       <form onSubmit={submit} className="space-y-3">
         <input autoFocus className={field} placeholder="Title" value={form.title} onChange={set('title')} required maxLength={200} />
         <textarea className={field} rows={3} maxLength={4000} placeholder="Description (optional)" value={form.description} onChange={set('description')} />
-        <div className="grid grid-cols-3 gap-2">
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
           <label className="text-xs text-slate-500">Priority
             <select className={field} value={form.priority} onChange={set('priority')}>{['low', 'medium', 'high'].map((p) => <option key={p}>{p}</option>)}</select>
           </label>
